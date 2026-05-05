@@ -15,3 +15,8 @@ Contato configurado:
 WhatsApp: (11) 9 4538-7973
 Instagram: @tecnofabri.tf
 E-mails: tecnofabri@tecnofabri.com.br / contato@tecnofabri.com.br
+
+Atualização v2:
+- Fonte do site alterada para Montserrat.
+- Mantidas/restauradas as imagens técnicas originais no layout: corte, dobra, solda TIG, solda MIG, montagem, acabamento, polimento, solda eletrodo e escada.
+- As novas fotos enviadas foram adicionadas sem substituir a estrutura técnica original.
